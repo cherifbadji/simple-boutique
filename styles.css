@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #111;
+    color: #fff;
+}
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ===== HERO SECTION ===== */
+#hero {
+    background-color: #f59b5e;
+    text-align: center;
+    color: white;
+    padding: 120px 20px;
+}
+
+#hero h1 {
+    font-size: 40px;
+}
+
+#hero p {
+    margin: 20px 0;
+    font-size: 18px;
+}
+
+.btn-hero {
+    padding: 12px 25px;
+    background: #ff6600;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* ===== SECTION PRODUITS ===== */
+#produits {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#produits h2 {
+    margin-bottom: 50px;
+}
+
+.grid-produits {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.card {
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card button {
+    margin-top: 15px;
+    background: #ff6600;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablette */
+@media (max-width: 900px) {
+    .grid-produits {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Téléphone */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        margin-top: 10px;
+    }
+
+    #hero h1 {
+        font-size: 38px;
+    }
+
+    .grid-produits {
+        grid-template-columns:1fr;
+    }
+    
+}
